@@ -1,0 +1,1 @@
+![Red The Apple](https://hips.hearstapps.com/hmg-prod/images/red-fresh-apple-isolated-on-white-background-royalty-free-image-1627314996.jpg)

@@ -1,1 +1,0 @@
-![Hops The Dog](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.istockphoto.com%2Fphotos%2Ffunny-dogs&psig=AOvVaw0QJSrk5-hF5CzO6J9F17um&ust=1710594350261000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCNCH1taq9oQDFQAAAAAdAAAAABAE)
